@@ -1,12 +1,12 @@
 modLoader="lowcodefml"
 loaderVersion="[40,)"
-license="MIT"
+license="Aquaculture Tinkers License"
 [[mods]]
     modId="aquaculture_tinkers"
     version="1.0.0"
     displayName="Tinkers' Aquaculture"
     description='''
-    Integration between Aquaculture 2 and Tinkers Construct 
+    Integration between Aquaculture 2 and Tinkers Construct
     '''
 [[dependencies.aquaculture_tinkers]]
     modId="forge"
