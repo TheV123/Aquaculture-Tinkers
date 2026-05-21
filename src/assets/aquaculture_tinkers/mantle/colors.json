@@ -1,8 +1,9 @@
 {
   "modifier.aquaculture_tinkers": {
-    "aquadynamic": "#7FFFD4"
+    "aquadynamic": "#7FFFD4",
+    "lucky_strike": "#2C854F"
   },
   "material.aquaculture_tinkers": {
-    "neptunium":    "#7FFFD4"
+    "neptunium": "#7FFFD4"
   }
 }

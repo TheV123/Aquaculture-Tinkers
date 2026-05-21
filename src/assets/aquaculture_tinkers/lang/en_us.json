@@ -5,5 +5,9 @@
 
   "modifier.aquaculture_tinkers.aquadynamic": "Aquadynamic",
   "modifier.aquaculture_tinkers.aquadynamic.flavor": "Water you wating for?",
-  "modifier.aquaculture_tinkers.aquadynamic.description": "Deals +3 additional damange to Aquatic mobs per level"
+  "modifier.aquaculture_tinkers.aquadynamic.description": "Deals +3 additional damange to Aquatic mobs per level",
+
+  "modifier.aquaculture_tinkers.lucky_strike": "Lucky Strike",
+  "modifier.aquaculture_tinkers.lucky_strike.flavor": "A Lucky charm to brave the seven seas",
+  "modifier.aquaculture_tinkers.lucky_strike.description": "Grants a 15% chance to deal 50% more damage"
 }
