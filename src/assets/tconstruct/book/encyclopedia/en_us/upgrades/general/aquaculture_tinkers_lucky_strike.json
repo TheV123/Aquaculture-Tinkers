@@ -1,0 +1,14 @@
+{
+  "modifier_id": "aquaculture_tinkers:lucky_strike",
+  "text": [
+    {
+      "text": "Grants 10% chance to deal 50% more damage."
+    },
+    {
+      "text": "On armor, grants 10% chance to take 50% less damage",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "effects": ["Maximum of 1 level", "Requires 1 upgrade slot"]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "aquaculture:message_in_a_bottle"
+    }
+  ],
+  "slots": { "upgrades": 1 },
+  "level": 1,
+  "result": "aquaculture_tinkers:lucky_strike",
+  "tools": {
+    "tag": "tconstruct:modifiable/melee"
+  }
+}
