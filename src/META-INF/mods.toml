@@ -3,7 +3,7 @@ loaderVersion = "*"
 license = "Aquaculture Tinkers License"
 [[mods]]
 modId = "aquaculture_tinkers"
-version = "1.0.1"
+version = "1.10"
 displayName = "Tinkers' Aquaculture"
 description = '''
     Integration between Aquaculture 2 and Tinkers Construct

@@ -1,7 +1,7 @@
 ## Aquaculture Tinkers
 
 ### Description
-Aquaculture Tinkers is a simple integration mod designed to integrate [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) and [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct). Currently it adds in integration for material `Neptunium`
+Aquaculture Tinkers is a simple integration mod designed to integrate [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) and [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct). Currently it adds integration for the `Neptunium` material (including the `Aquadynamic` trait) and the `Lucky Strike` upgrade modifier.
 
 This mod is made possible through the mod [Json Things](https://www.curseforge.com/minecraft/mc-mods/json-things) and follows the example set from [Tinkers Things](https://www.curseforge.com/minecraft/mc-mods/tinkers-json-things). Special thanks to the author of Tinkers Things for providing a good example of how to utilize the JSON Things mod. Special thanks also to the authors of Tinkers Construct for creating an amazing mod that certainly is one of the greatest of all time.
 

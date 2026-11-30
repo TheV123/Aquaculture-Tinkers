@@ -1,4 +1,4 @@
 @echo off
-IF EXIST "Aquaculture-Tinkers-1.0.1.jar" DEL "Aquaculture-Tinkers-1.0.1.jar"
+IF EXIST "Aquaculture-Tinkers-1.10.jar" DEL "Aquaculture-Tinkers-1.10.jar"
 cd src
-jar --create --file ../Aquaculture-Tinkers-1.0.1.jar *
+jar --create --file ../Aquaculture-Tinkers-1.10.jar *
