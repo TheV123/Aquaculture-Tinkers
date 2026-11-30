@@ -1,29 +1,28 @@
 {
-  "fallbacks": [ "rock" ],
-  "color": "7FFFD4",
-  "luminosity": 7,
+  "fallbacks": ["metal"],
+  "color": "FF17F4B8",
+  "luminosity": 4,
   "generator": {
     "transformer": {
       "type": "tconstruct:recolor_sprite",
       "color_mapping": {
         "type": "tconstruct:grey_to_color",
         "palette": [
-          { "grey": 0,   "color": "FF000000" },
-          { "grey": 63,  "color": "FF898989" },
-          { "grey": 102, "color": "073763" },
-          { "grey": 140, "color": "5fcede" },
-          { "grey": 178, "color": "16537e" },
-          { "grey": 216, "color": "cfeff3" },
-          { "grey": 255, "color": "7FFFD4" }
+          { "grey": 0, "color": "FF000000" },
+          { "grey": 63, "color": "FF02342A" },
+          { "grey": 102, "color": "FF04604B" },
+          { "grey": 140, "color": "FF079A77" },
+          { "grey": 178, "color": "FF0AC99A" },
+          { "grey": 216, "color": "FF17F4B8" },
+          { "grey": 255, "color": "FF8CFBDC" }
         ]
       }
     },
-    "supportedStats": [
+    "supported_stats": [
       "tconstruct:head",
       "tconstruct:handle",
       "tconstruct:binding",
       "tconstruct:repair_kit",
-      
       "tconstruct:armor_plating",
       "tconstruct:plating_boots",
       "tconstruct:plating_leggings",
@@ -35,6 +34,6 @@
       "tconstruct:grip",
       "tconstruct:limb"
     ],
-    "ignoreMaterialStats": false
+    "ignore_material_stats": false
   }
 }

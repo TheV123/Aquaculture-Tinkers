@@ -1,0 +1,8 @@
+{
+  "icon": "aquaculture_tinkers:neptunium_bucket",
+  "after": ["tconstruct:world"],
+  "translation_key": "itemGroup.aquaculture_tinkers.aquaculture_tinkers",
+  "items": [
+    "aquaculture_tinkers:neptunium_bucket"
+  ]
+}

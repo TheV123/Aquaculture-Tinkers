@@ -6,10 +6,20 @@
       "item": "aquaculture:message_in_a_bottle"
     }
   ],
-  "slots": { "upgrades": 1 },
+  "slots": {
+    "upgrades": 1
+  },
   "level": 1,
   "result": "aquaculture_tinkers:lucky_strike",
-  "tools": {
-    "tag": "tconstruct:modifiable/melee"
-  }
+  "tools": [
+    {
+      "tag": "tconstruct:modifiable/melee"
+    },
+    {
+      "tag": "tconstruct:modifiable/ranged"
+    },
+    {
+      "tag": "tconstruct:modifiable/armor"
+    }
+  ]
 }

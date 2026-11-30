@@ -1,13 +1,20 @@
 {
+  "itemGroup.aquaculture_tinkers.aquaculture_tinkers": "Aquaculture Tinkers",
+
   "material.aquaculture_tinkers.neptunium": "Neptunium",
   "fluid_type.aquaculture_tinkers.neptunium": "Molten Neptunium",
   "item.aquaculture_tinkers.neptunium_bucket": "Molten Neptunium Bucket",
 
   "modifier.aquaculture_tinkers.aquadynamic": "Aquadynamic",
-  "modifier.aquaculture_tinkers.aquadynamic.flavor": "Water you wating for?",
-  "modifier.aquaculture_tinkers.aquadynamic.description": "Deals +3 additional damange to Aquatic mobs per level",
+  "modifier.aquaculture_tinkers.aquadynamic.flavor": "Water you waiting for?",
+  "modifier.aquaculture_tinkers.aquadynamic.description": "Deals +3 additional damage to Aquatic mobs per level",
+  "modifier.aquaculture_tinkers.aquadynamic.attack_damage": "Aquatic Damage",
+  "modifier.aquaculture_tinkers.aquadynamic.projectile_damage": "Aquatic Power",
 
   "modifier.aquaculture_tinkers.lucky_strike": "Lucky Strike",
-  "modifier.aquaculture_tinkers.lucky_strike.flavor": "A Lucky charm to brave the seven seas",
-  "modifier.aquaculture_tinkers.lucky_strike.description": "Grants a 15% chance to deal 50% more damage"
+  "modifier.aquaculture_tinkers.lucky_strike.flavor": "A lucky charm to brave the seven seas",
+  "modifier.aquaculture_tinkers.lucky_strike.description": "Grants +1 Looting and +10% weapon damage, or +8% damage resistance when worn on armor",
+  "modifier.aquaculture_tinkers.lucky_strike.attack_damage": "Lucky Strike Damage",
+  "modifier.aquaculture_tinkers.lucky_strike.projectile_damage": "Lucky Strike Power",
+  "modifier.aquaculture_tinkers.lucky_strike.resistance": "Lucky Resistance"
 }

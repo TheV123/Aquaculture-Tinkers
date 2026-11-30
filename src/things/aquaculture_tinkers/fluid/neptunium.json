@@ -2,6 +2,7 @@
   "type": "flowing",
   "bucket": {
     "max_stack_size": 1,
+    "container": "minecraft:bucket",
     "group": "aquaculture_tinkers:aquaculture_tinkers"
   },
   "block": {
@@ -10,10 +11,9 @@
     "damage": 4
   },
   "fluid_type": {
-    "parent": "",
     "still_texture": "tconstruct:fluid/molten/still",
     "flowing_texture": "tconstruct:fluid/molten/flowing",
-    "color": [127,255,212],
+    "color": [23, 244, 184],
     "density": 2000,
     "luminosity": 6,
     "temperature": 1550,
@@ -22,7 +22,7 @@
 
     "motion_scale": 0.0023333,
     "fall_distance_modifier": 0.5,
-    
+
     "can_push_entity": true,
     "can_swim": true,
     "can_drown": true,
@@ -30,7 +30,7 @@
     "can_hydrate": false,
     "can_convert_to_source": false,
     "supports_boating": false,
-    
+
     "sounds": {
       "bucket_fill": "item.bucket.fill_lava",
       "bucket_empty": "item.bucket.empty_lava"

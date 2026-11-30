@@ -9,6 +9,15 @@
         "type": "mantle:mob_type",
         "mobs": "minecraft:water"
       }
+    },
+    {
+      "type": "tconstruct:conditional_power",
+      "each_level": 3.0,
+      "percent": false,
+      "target": {
+        "type": "mantle:mob_type",
+        "mobs": "minecraft:water"
+      }
     }
   ],
   "tooltip_display": "always"

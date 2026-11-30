@@ -2,10 +2,10 @@
   "modifier_id": "aquaculture_tinkers:lucky_strike",
   "text": [
     {
-      "text": "Grants 10% chance to deal 50% more damage."
+      "text": "Grants +1 Looting and +10% damage to melee and ranged weapons."
     },
     {
-      "text": "On armor, grants 10% chance to take 50% less damage",
+      "text": "On armor, grants +1 Looting and +8% resistance against all protectable damage.",
       "paragraph": true
     }
   ],
