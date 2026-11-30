@@ -13,8 +13,5 @@
 
   "modifier.aquaculture_tinkers.lucky_strike": "Lucky Strike",
   "modifier.aquaculture_tinkers.lucky_strike.flavor": "A lucky charm to brave the seven seas",
-  "modifier.aquaculture_tinkers.lucky_strike.description": "Grants +1 Looting and +10% weapon damage, or +8% damage resistance when worn on armor",
-  "modifier.aquaculture_tinkers.lucky_strike.attack_damage": "Lucky Strike Damage",
-  "modifier.aquaculture_tinkers.lucky_strike.projectile_damage": "Lucky Strike Power",
-  "modifier.aquaculture_tinkers.lucky_strike.resistance": "Lucky Resistance"
+  "modifier.aquaculture_tinkers.lucky_strike.description": "Grants +2 Luck while held, and a 15% chance on hit while underwater to gain Haste or Strength for 10 seconds"
 }
